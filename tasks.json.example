@@ -1,0 +1,31 @@
+{
+  "project": "My Project Name",
+  "description": "Brief description of what we're building",
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Add database column for user email",
+      "done": false
+    },
+    {
+      "id": "2",
+      "title": "Create signup form component",
+      "done": false
+    },
+    {
+      "id": "3",
+      "title": "Add email validation on signup",
+      "done": false
+    },
+    {
+      "id": "4",
+      "title": "Create login page",
+      "done": false
+    },
+    {
+      "id": "5",
+      "title": "Add logout button to navbar",
+      "done": false
+    }
+  ]
+}
